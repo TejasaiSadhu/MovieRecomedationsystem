@@ -180,6 +180,34 @@ This is a complete, production-ready project. Feel free to:
 - Add tests
 - Deploy to production
 
+## 🚀 Deployment
+
+### Push to GitHub
+
+1. Follow the guide in **[GITHUB_PUSH.md](GITHUB_PUSH.md)**
+2. Use Personal Access Token (not password) for authentication
+
+### Deploy to Production
+
+1. Read **[DEPLOYMENT.md](DEPLOYMENT.md)** for complete deployment guide
+2. **Recommended Platforms:**
+   - Backend: Railway or Render
+   - Frontend: Vercel or Netlify
+3. Set environment variables as documented
+4. Update CORS origins with your frontend URL
+
+### Quick Deploy Commands
+
+```bash
+# Push to GitHub
+git init
+git add .
+git commit -m "Initial commit"
+git branch -M main
+git remote add origin https://github.com/TejasaiSadhu/MovieRecomedationsystem.git
+git push -u origin main
+```
+
 ## 📝 License
 
 This project is open source and available for educational purposes.
@@ -189,3 +217,9 @@ This project is open source and available for educational purposes.
 Your Netflix-like Movie Recommendation System is ready to use!
 
 For help, check the documentation files or visit http://localhost:8000/docs for API documentation.
+
+## 🔗 Links
+
+- **[GITHUB_PUSH.md](GITHUB_PUSH.md)** - How to push to GitHub
+- **[DEPLOYMENT.md](DEPLOYMENT.md)** - Complete deployment guide
+- **[START_HERE.md](START_HERE.md)** - Quick start guide
