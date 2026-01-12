@@ -1,0 +1,27 @@
+[
+  {
+    "full_name": "Abc",
+    "email": "abc@gmail.com",
+    "password": "6ca13d52ca70c883e0f0bb101e425a89e8624de51db2d2392593af6a84118090"
+  },
+  {
+    "full_name": "Xyz",
+    "email": "xyz@gmail.com",
+    "password": "f0a72890897acefdb2c6c8c06134339a73cc6205833ca38dba6f9fdc94b60596"
+  },
+  {
+    "full_name": "Aashritha",
+    "email": "aashritha@gmail.com",
+    "password": "b75ed75a458753548baf8ae4cd6d42fc93d95a926c897247d903444ffd951d4f"
+  },
+  {
+    "full_name": "Abcd",
+    "email": "abcd@gmail.com",
+    "password": "983487d9c4b7451b0e7d282114470d3a0ad50dc5e554971a4d1cda04acde670b"
+  },
+  {
+    "full_name": "Sadhu Teja Sai",
+    "email": "2200032562@kluniversity.in",
+    "password": "e2a0e65ec04f32e960c55ef67e575b71422d5bfb3a756388234e777e69a40aa6"
+  }
+]
